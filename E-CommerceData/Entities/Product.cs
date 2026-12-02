@@ -1,4 +1,5 @@
-﻿using System;
+﻿using Microsoft.EntityFrameworkCore;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
 using System.Linq;
@@ -14,6 +15,7 @@ namespace E_CommerceData.Entities
         public string Name { get; set; }
         [MaxLength(500)]
         public string Description { get; set; }
+        [Precision(18,2)]
         public decimal Price { get; set; }
         public int StockQuantity { get; set; }
         public bool IsAvailable { get; set; }

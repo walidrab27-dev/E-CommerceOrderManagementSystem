@@ -1,0 +1,7 @@
+# Use this workspace to collaborate
+workspace:
+  id: acd51ee6-59bd-4983-8258-dd5fe442f17b
+
+localResources:
+  specs:
+    - ../E-CommerceManagementSystemWebAPI/obj/Debug/net8.0/EndpointInfo/E-CommerceManagementSystemWebAPI.json

@@ -1,4 +1,5 @@
-﻿using System;
+﻿using Microsoft.EntityFrameworkCore;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
 using System.Linq;
@@ -12,6 +13,7 @@ namespace E_CommerceData.Entities
         public int Id { get; set; }
         [MaxLength(50)]
         public string Code { get; set; }
+        [Precision(18, 2)]
         public decimal DiscountPercentage { get; set; }
         public DateTime ExpiryDate { get; set; }
         public bool IsActive { get; set; }
